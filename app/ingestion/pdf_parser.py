@@ -1,6 +1,6 @@
 import re
 from pathlib import Path
-import fitz
+import pymupdf
 from pydantic import BaseModel
 
 
@@ -33,7 +33,7 @@ def extract_pages(pdf_path: str | Path) -> list[PageContent]:
         raise FileNotFoundError(f"PDF not found: {path}")
 
     pages: list[PageContent] = []
-    with fitz.open(path) as doc:
+    with pymupdf.open(path) as doc:
         for idx, page in enumerate(doc, start=1):
             cleaned = _clean_text(page.get_text("text"))
             if cleaned:

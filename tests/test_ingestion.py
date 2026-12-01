@@ -1,14 +1,14 @@
 from pathlib import Path
-import fitz
+import pymupdf
 import pytest
 from app.ingestion.pdf_parser import chunk_pages, extract_pages
 
 
 def _make_pdf(path: Path, page_texts: list[str]) -> Path:
-    doc = fitz.open()
+    doc = pymupdf.open()
     for text in page_texts:
         page = doc.new_page()
-        page.insert_textbox(fitz.Rect(50, 50, 545, 790), text, fontsize=11)
+        page.insert_textbox(pymupdf.Rect(50, 50, 545, 790), text, fontsize=11)
     doc.save(path)
     doc.close()
     return path

@@ -1,5 +1,7 @@
 # FinOps AI Copilot
 
+[![CI — Unit Tests & Offline Eval Gates](https://github.com/Sathwik95/finops-ai-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/Sathwik95/finops-ai-copilot/actions/workflows/ci.yml)
+
 Production-grade hybrid agentic copilot for financial analysis and cloud FinOps. Combines two-stage hybrid retrieval over SEC 10-K filings with read-only SQL analytics exposed via an official **MCP Python SDK v2** tool server, semantic caching, tiered Claude model routing, security guardrails, and automated offline evaluation gates.
 
 ## Architecture

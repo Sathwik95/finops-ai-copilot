@@ -1,5 +1,5 @@
 from pathlib import Path
-import fitz
+import pymupdf
 
 PAGES = [
     """MERIDIAN CLOUD SYSTEMS, INC. — FORM 10-K (FY2025)
@@ -40,10 +40,10 @@ between $1.68 billion and $1.73 billion, prioritizing FinOps automation and mult
 def main() -> None:
     out_path = Path("data/meridian_10k_2025.pdf")
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    doc = fitz.open()
+    doc = pymupdf.open()
     for text in PAGES:
         page = doc.new_page()
-        page.insert_textbox(fitz.Rect(50, 50, 545, 790), text, fontsize=11)
+        page.insert_textbox(pymupdf.Rect(50, 50, 545, 790), text, fontsize=11)
     doc.save(out_path)
     doc.close()
     print(f"Created {out_path} ({len(PAGES)} pages)")
