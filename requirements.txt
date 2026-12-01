@@ -10,10 +10,12 @@ attrs==26.1.0
 bcrypt==5.0.0
 build==1.6.1
 certifi==2026.11.20
+cffi==2.1.1
 charset-normalizer==3.5.3
 chromadb==1.5.9
 click==8.5.1
 cloudpickle==3.1.3
+cryptography==50.0.2
 docstring_parser==0.18.0
 durationpy==0.12
 filelock==4.3.2
@@ -41,6 +43,8 @@ jsonschema-specifications==2025.9.1
 kubernetes==37.0.3
 markdown-it-py==4.3.0
 MarkupSafe==3.0.4
+mcp==2.3.0
+mcp-types==2.3.0
 mdurl==0.1.2
 mmh3==5.3.1
 mpmath==1.3.0
@@ -65,10 +69,12 @@ propcache==0.5.4
 protobuf==7.36.2
 psutil==7.2.2
 pybase64==1.5.2
+pycparser==3.12
 pydantic==2.14.4
 pydantic-settings==2.16.3
 pydantic_core==2.50.5
 Pygments==2.21.0
+PyJWT==2.15.1
 pymupdf==2.2
 pymupdf4llm==2.2
 pymupdf_layout==2.2
@@ -77,6 +83,7 @@ pyproject_hooks==1.3.3
 pytest==9.2.0
 python-dateutil==4.0.0
 python-dotenv==1.2.4
+python-multipart==0.0.34
 PyYAML==6.0.4
 rank-bm25==0.2.2
 referencing==0.37.0
@@ -91,6 +98,8 @@ scipy==1.17.1
 sentence-transformers==6.3.0
 shellingham==1.5.4
 sniffio==1.3.1
+sse-starlette==3.7.1
+starlette==1.10.0
 sympy==1.14.0
 tabulate==0.10.0
 tenacity==9.2.1
