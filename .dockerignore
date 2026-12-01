@@ -1,0 +1,9 @@
+.venv
+.git
+.env
+__pycache__
+.pytest_cache
+chroma_db
+data/finops.db
+data/uploads
+*.pyc
